@@ -1,9 +1,23 @@
 {
   "name": "@dongasai/dsh-project-mcp",
   "version": "2.0.0",
-  "private": true,
   "type": "module",
   "description": "Mount each session's own project .mcp.json into that session's scope.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dongasai/dsh-project-mcp.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "IMPLEMENTATION.md",
+    "AGENTS.md"
+  ],
   "scripts": {
     "test": "node test/regress.mjs"
   },
